@@ -1,4 +1,4 @@
-chainlit==2.0.2
+chainlit==2.8.5
 openai
 requests
 numpy
